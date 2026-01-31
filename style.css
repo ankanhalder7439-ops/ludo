@@ -1,0 +1,146 @@
+body{
+    background-color:white;
+    height:100vh;
+    width:100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.ludo{
+    height:900px;
+    width:900px;
+    border:1px solid black;
+    border-radius: 20px;
+    display:grid;
+    grid-template-rows: repeat(3, 300px);
+}
+.one{
+    background-color: red;
+    border-radius: 20px 20px 0 0;
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+}
+.two{
+    background-color: rgb(0, 0, 0);
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+}
+.three{
+    background-color: green;
+    border-radius: 0 0 20px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+}
+.red{
+    background-color: red;
+    border-radius: 20px 0 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:1px solid black
+}
+.score{
+    background-color: white;
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+}
+.score1{
+    background-color: white;
+    display: grid;
+    grid-template-rows: repeat(3, 100px);
+}
+.green{
+    background-color: green;
+    border-radius: 0 20px 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:1px solid black
+}
+.blue{
+    background-color: blue;
+    border-radius: 0 0 0 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:1px solid black
+}
+.yellow{
+    background-color: yellow;
+    border-radius: 0 0 20px 0 ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:1px solid black
+}
+
+.dec{
+    background-color: white;
+    height:80%;
+    width:80%;
+    border-radius: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px;
+    justify-content: center;
+    align-items: center;
+    row-gap: 0px;
+    border:1px solid black
+}
+.mid{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.round{
+    background-color: white;
+    border-radius:50%;
+    height:300px;
+    width:300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.round h1{
+    font-size: 50px;
+}
+.lal{
+    background-color: rgb(255, 0, 0);
+    height:80px;
+    width:80px;
+    border-radius: 30%;
+    border:1px solid black
+}
+.sbj{
+    background-color: green;
+    height:80px;
+    width:80px;
+    border-radius: 30%;
+    border:1px solid black
+}
+.nil{
+    background-color:blue;
+    height:80px;
+    width:80px;
+    border-radius: 30%;
+    border:1px solid black
+}
+.hld{
+    background-color:yellow;
+    height:80px;
+    width:80px;
+    border-radius: 30%;
+    border:1px solid black
+}
+.div{
+    display: grid;
+    grid-template-rows: repeat(6, 50px);
+}
+.sc{
+    border:1px solid black
+}
+.div1{
+    display: grid;
+    grid-template-columns: repeat(6, 50px);
+}
